@@ -15,10 +15,11 @@
 ## How — 어떻게 쓰나
 
 ```bash
-python3 main.py
+python3 main.py 배달주문
 ```
 
-(고른 도메인을 바꾸려면 `config.py` 의 `사용할_도메인` 을 고치세요.)
+(윈도우에서 `python3` 가 안 되면 `python main.py 배달주문` 으로 실행하세요.)
+(이름을 빼고 `python3 main.py` 만 치면 `config.py` 의 `사용할_도메인` 을 씁니다.)
 
 ## 데이터
 
