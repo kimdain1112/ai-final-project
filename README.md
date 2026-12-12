@@ -54,4 +54,5 @@ python3 main.py
 pytest -v
 ```
 
-(테스트 ○개. 무엇을 막는 테스트인지는 `test_project.py` 의 함수 이름을 보세요.)
+(윈도우에서 `pytest` 를 못 찾으면 `python -m pytest -v` 로 실행하세요.)
+(테스트 5개. 무엇을 막는 테스트인지는 `test_project.py` 의 함수 이름을 보세요.)
